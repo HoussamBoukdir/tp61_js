@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #dv1{
+            width: 200px;
+            height: 200px;
+            border: 1px solid black;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <select name="" id="opt_coul" onchange="action_change()">
+        <option selected>--select color--</option>
+        <option value="red">Red</option>
+        <option value="green">Green</option>
+        <option value="blue">Blue</option>
+        <option value="yellow">Yellow</option>
+        <option value="black">Black</option>
+
+    </select>
+    <div id="dv1"></div>
+    <script>
+        function action_change(){
+            let couleur=document.getElementById("opt_coul").value;
+            console.log(couleur);
+            document.getElementById("dv1").style.backgroundColor=couleur;
+        }
+    </script>
+</body>
+</html>
